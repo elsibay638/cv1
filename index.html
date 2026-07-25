@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Youssef Elsibay | Network Engineer</title>
+<link rel="stylesheet" href="style.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="grid-overlay"></div>
+
+<nav id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="logo">YE<span class="dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<header id="home" class="hero">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow"><span class="status-dot"></span> Available for network engineering roles</p>
+      <h1>Youssef <span class="highlight">Elsibay</span></h1>
+      <h2 class="typewriter"><span id="typewriter-text"></span><span class="cursor">_</span></h2>
+      <p class="hero-desc">Building resilient, secure networks that keep businesses connected. Specialized in enterprise routing, switching, and firewall infrastructure.</p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn btn-primary">Get in touch</a>
+        <a href="#skills" class="btn btn-outline">View skills</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <div class="photo-frame">
+        <div class="photo-corner tl"></div>
+        <div class="photo-corner tr"></div>
+        <div class="photo-corner bl"></div>
+        <div class="photo-corner br"></div>
+        <img src="youssef.jpg" alt="Youssef Elsibay" />
+      </div>
+      <div class="orbit-ring"></div>
+    </div>
+  </div>
+  <div class="scroll-indicator"><span>Scroll</span><div class="scroll-line"></div></div>
+</header>
+
+<main>
+  <section id="about" class="section">
+    <div class="section-header">
+      <span class="section-tag">01 — About</span>
+      <h2>Profile</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-card">
+        <h3>Who I am</h3>
+        <p>I'm a Network Engineer with a Bachelor's degree in Computers and Information, specialized in Information Technology. I design, deploy, and maintain enterprise-grade network infrastructure — from routing and switching to security and firewall configuration — ensuring systems stay fast, stable, and protected.</p>
+      </div>
+      <div class="about-stats">
+        <div class="stat-item">
+          <span class="stat-number" data-count="9">0</span>
+          <span class="stat-label">Core Technologies</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-count="100">0</span>
+          <span class="stat-label">% Dedication</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-degree">B.Sc.</span>
+          <span class="stat-label">Computers &amp; Information (IT)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <div class="section-header">
+      <span class="section-tag">02 — Expertise</span>
+      <h2>Skills</h2>
+    </div>
+    <div class="skills-grid" id="skillsGrid">
+      <!-- injected by JS -->
+    </div>
+  </section>
+
+  <section id="certificates" class="section">
+    <div class="section-header">
+      <span class="section-tag">03 — Certificates</span>
+      <h2>Certificates</h2>
+    </div>
+    <div class="certs-grid">
+
+      <div class="cert-card">
+        <div class="cert-img-wrap">
+          <img src="cert-cisco.png" alt="Cisco Networking Academy — Networking Basics" />
+          <div class="cert-overlay">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+            <span>Hover to enlarge</span>
+          </div>
+        </div>
+        <div class="cert-footer">
+          <div class="cert-meta">
+            <span class="cert-issuer">Cisco Networking Academy</span>
+            <h3>Networking Basics</h3>
+            <span class="cert-date">17 Jul 2026</span>
+          </div>
+          <a href="cert-cisco.png" download="Certificate-Cisco-Networking-Basics-Youssef-Elsibay.png" class="btn btn-download">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M12 15V3m0 12-4-4m4 4 4-4"/><path d="M2 17l.621 2.485A2 2 0 0 0 4.561 21h14.878a2 2 0 0 0 1.94-1.515L22 17"/></svg>
+            Download
+          </a>
+        </div>
+      </div>
+
+      <div class="cert-card">
+        <div class="cert-img-wrap">
+          <img src="cert-instant.png" alt="INSTANT — Network Diploma" />
+          <div class="cert-overlay">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+            <span>Hover to enlarge</span>
+          </div>
+        </div>
+        <div class="cert-footer">
+          <div class="cert-meta">
+            <span class="cert-issuer">INSTANT Software Solutions</span>
+            <h3>Network Diploma (150 Hours)</h3>
+            <span class="cert-date">17 Jun 2026</span>
+          </div>
+          <a href="cert-instant.png" download="Certificate-INSTANT-Network-Diploma-Youssef-Elsibay.png" class="btn btn-download">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M12 15V3m0 12-4-4m4 4 4-4"/><path d="M2 17l.621 2.485A2 2 0 0 0 4.561 21h14.878a2 2 0 0 0 1.94-1.515L22 17"/></svg>
+            Download
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="cv-banner">
+      <div class="cv-banner-text">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="28" height="28"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        <div>
+          <h3>Curriculum Vitae</h3>
+          <p>Full resume with experience, education, and skills</p>
+        </div>
+      </div>
+      <a href="cv-youssef-elsibay.pdf" download="CV-Youssef-Elsibay.pdf" class="btn btn-primary">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M12 15V3m0 12-4-4m4 4 4-4"/><path d="M2 17l.621 2.485A2 2 0 0 0 4.561 21h14.878a2 2 0 0 0 1.94-1.515L22 17"/></svg>
+        Download CV
+      </a>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="section-header">
+      <span class="section-tag">04 — Contact</span>
+      <h2>Let's connect</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-card">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21c-4.5-4.5-7-8.14-7-11.5A7 7 0 0 1 19 9.5c0 3.36-2.5 7-7 11.5Z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+        </div>
+        <h3>Location</h3>
+        <p>Alexandria, Egypt</p>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 5c0-1 1-2 2-2h2.5c.4 0 .8.3.9.7l1 3.2c.1.4 0 .8-.3 1.1L7.7 9.4a13 13 0 0 0 6.9 6.9l1.4-1.4c.3-.3.7-.4 1.1-.3l3.2 1c.4.1.7.5.7.9V19c0 1-1 2-2 2h-1C10.2 21 3 13.8 3 5Z"/></svg>
+        </div>
+        <h3>Phone</h3>
+        <p>01554211522</p>
+      </div>
+      <div class="contact-card">
+        <div class="contact-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        </div>
+        <h3>Email</h3>
+        <p><a href="mailto:youssefelsibay53@gmail.com">youssefelsibay53@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="cta-banner">
+      <p>Have a network to build, secure, or troubleshoot?</p>
+      <a href="mailto:youssefelsibay53@gmail.com" class="btn btn-primary">Say Hello</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; <span id="year"></span> Youssef Elsibay — Network Engineer. All rights reserved.</p>
+</footer>
+
+<!-- Skill Modal -->
+<div id="skillModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h3 id="modalTitle"></h3>
+      <button id="modalClose" class="modal-close" aria-label="Close">&times;</button>
+    </div>
+    <p id="modalDesc"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
